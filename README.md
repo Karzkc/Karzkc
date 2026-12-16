@@ -1,86 +1,44 @@
 <img src="https://philna.sh/_astro/react.Dr2GeIML.gif" alt="" />
-<h1>Sup Everyone 👋, I'm Kartik</h1>
-<h2>💫 About Me: </h2>
-
-I'm Currently Working on <strong>Fullstack Development</strong> and <strong>DSA in C++</strong> <br>
-I'm onto <strong>NEXT.JS</strong> <br>
-Some Projects by me ;)
-- [My Portfolio ](https://portfolio-kartik-puce.vercel.app/)
-- [What to Watch Next - A Site for Cinephiles ](https://what-to-watch-next-by-kartik.vercel.app/)
-- [X(Twitter) CLONE ](https://x-clone-five-gules.vercel.app/)
-- [Taskify-Your Todo App](https://taskify-todo-app-blush.vercel.app/)
-- [Netflix UI clone](https://karzkc.github.io/Netflix-Ui-Clone/) (non-responsive😞)
-- [Spotify Clone](https://karzkc.github.io/Spotify-Clone/) (local network only)
-<!--Fragrantic Island: https://karzkc.github.io/Fragrantic-Island-/-->
-<br>
- <!---<div align="center">
-  <img src="https://media4.giphy.com/media/v1.Y2lkPTc5MGI3NjExcDh4bnJqdXd3Y2F5bWJ0M3U2ejJraHUzbGwxczBvOWFnYzNkdW40NyZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/91P04R5jGNGZZIDm0N/giphy.gif" alt="aizen-sama" height="220">
-</div>--->
-
-## 🌐 Socials:
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://www.instagram.com/kartikk_0803/) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/kartik-khiriya-483a81319/) [![Reddit](https://img.shields.io/badge/Reddit-%23FF4500.svg?logo=Reddit&logoColor=white)](https://reddit.com/user/Karzkc08) [![X](https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white)](https://x.com/@karzkc0803) 
-
-# 💻 Tech Stack:
-<ul>
-  <li>
-    <img src="https://img.shields.io/badge/html5-%23E34F26.svg?style=flat&logo=html5&logoColor=white" alt="HTML5">
-    <img src="https://img.shields.io/badge/css3-%231572B6.svg?style=flat&logo=css3&logoColor=white" alt="CSS3">
-    <img src="https://img.shields.io/badge/javascript-%23323330.svg?style=flat&logo=javascript&logoColor=%23F7DF1E" alt="JavaScript">
-   <img src="https://img.shields.io/badge/typescript-%23007ACC.svg?style=flat&amp;logo=typescript&amp;logoColor=white" alt="TypeScript">
-  </li>
-  <li>
-    <img src="https://img.shields.io/badge/node.js-6DA55F?style=flat-square&logo=node.js&logoColor=white" alt="NodeJS">
-    <img src="https://img.shields.io/badge/express.js-%23404d59.svg?style=flat-square&logo=express&logoColor=%2361DAFB" alt="Express.js">
-    <a href='https://mongoosejs.com/docs/' target="_blank"><img alt='mongoose' src='https://img.shields.io/badge/Mongoose-100000?style=flat&logo=mongoose&logoColor=880000&labelColor=FFFFFF&color=880000'/></a>
-    <img src="https://img.shields.io/badge/ejs-%23B4CA65.svg?style=flat&logo=ejs&logoColor=black" alt="EJS">
-  </li>
-  <li>
-    <img src="https://img.shields.io/badge/react-%2320232a.svg?style=flat&logo=react&logoColor=%2361DAFB" alt="React">
-    <img src="https://img.shields.io/badge/-React%20Query-FF4154?style=flat&logo=react%20query&logoColor=white" alt="React Query">
-    <img src="https://img.shields.io/badge/React_Router-CA4245?style=flat&logo=react-router&logoColor=white" alt="React Router">
-    <img src="https://img.shields.io/badge/redux-%23593d88.svg?style=flat&logo=redux&logoColor=white" alt="Redux">
-  </li>
-  <li>  
-    <img src="https://img.shields.io/badge/Next-black?style=flat&logo=next.js&logoColor=white" alt="Next">
-  </li>
-  <li>
-    <img src="https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=flat&logo=mongodb&logoColor=white" alt="MongoDB">
-    <img src="https://img.shields.io/badge/mysql-4479A1.svg?style=flat&logo=mysql&logoColor=white" alt="MySQL">
-   <img src="https://img.shields.io/badge/postgres-%23316192.svg?style=flat&logo=postgresql&logoColor=white" alt="PostGres SQL">
-   
-  </li>
-  <li>
-    <img src="https://img.shields.io/badge/python-3670A0?style=flat&logo=python&logoColor=ffdd54" alt="Python">
-    <img src="https://img.shields.io/badge/flask-%23000.svg?style=flat&logo=flask&logoColor=white" alt="Flask">
-  </li>
-  <li>
-    <img src="https://img.shields.io/badge/git-%23F05033.svg?style=flat&logo=git&logoColor=white" alt="Git">
-    <img src="https://img.shields.io/badge/github-%23121011.svg?style=flat&logo=github&logoColor=white" alt="GitHub">
-    <img src="https://img.shields.io/badge/vite-%23646CFF.svg?style=flat&logo=vite&logoColor=white" alt="Vite">
-    <img src="https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white" alt="Postman">
-  </li>
-    <li>
-    <img src="https://img.shields.io/badge/php-%23777BB4.svg?style=flat&logo=php&logoColor=white" alt="PHP">
-   
-  </li>
-    <li>
-    <img src="https://img.shields.io/badge/c-%2300599C.svg?style=flat&logo=c&logoColor=white" alt="C">
-    <img src="https://img.shields.io/badge/c++-%2300599C.svg?style=flat&logo=c%2B%2B&logoColor=white" alt="C++">
-  </li>
-</ul>
-<h1>📊 GitHub Stats:</h1>
+ 
+# Sup Everyone 👋, I'm Kartik
+ 
+## 💫 About Me
+ 
+Full-stack developer in the making (React, Next.js, Node.js, MongoDB), BCA student at SICSR, Pune.
+Winner of SICSR's Internal Smart India Hackathon 2026 🏆
+Practicing DSA in C++ (120+ LeetCode problems and counting).
+ 
+**Currently looking for a Software Engineering internship, Feb–May 2027.** If you're hiring or know someone who is, say hi 🙂
+ 
+## 🚀 Stuff I've Built
+ 
+- 🏆 **Goonj**: SIH 2026 winner. An accessibility app that turns multi-speaker conversations into text on one device for deaf and hard-of-hearing users. I worked on the UI and accessibility side.
+- 🎬 [What to Watch Next](https://what-to-watch-next-by-kartik.vercel.app/): a movie and show discovery app with auth, watchlist, ratings and recommendations (Next.js, Tailwind, MongoDB)
+- 🌐 [My Portfolio](https://portfolio-kartik-puce.vercel.app/)
+- 🐦 [X (Twitter) Clone](https://x-clone-five-gules.vercel.app/)
+- ✅ [Taskify](https://taskify-todo-app-blush.vercel.app/): a todo app with full CRUD
+ 
+## 🌐 Find Me
+ 
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/kartik-khiriya-483a81319/) [![Portfolio](https://img.shields.io/badge/Portfolio-000?logo=vercel&logoColor=white)](https://portfolio-kartik-puce.vercel.app/) [![Email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:kartikkhiriya3@gmail.com) [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://www.instagram.com/kartikk_0803/)
+ 
+## 💻 Tech Stack
+ 
+**Languages:** ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=flat&logo=typescript&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=flat&logo=javascript&logoColor=%23F7DF1E) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=flat&logo=c%2B%2B&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=flat&logo=python&logoColor=ffdd54)
+ 
+**Frontend:** ![React](https://img.shields.io/badge/react-%2320232a.svg?style=flat&logo=react&logoColor=%2361DAFB) ![Next.js](https://img.shields.io/badge/Next-black?style=flat&logo=next.js&logoColor=white) ![Tailwind](https://img.shields.io/badge/tailwind-%2338B2AC.svg?style=flat&logo=tailwind-css&logoColor=white) ![React Query](https://img.shields.io/badge/-React%20Query-FF4154?style=flat&logo=react%20query&logoColor=white) ![Redux](https://img.shields.io/badge/redux-%23593d88.svg?style=flat&logo=redux&logoColor=white)
+ 
+**Backend:** ![Node.js](https://img.shields.io/badge/node.js-6DA55F?style=flat&logo=node.js&logoColor=white) ![Express](https://img.shields.io/badge/express.js-%23404d59.svg?style=flat&logo=express&logoColor=%2361DAFB) ![Mongoose](https://img.shields.io/badge/Mongoose-880000?style=flat&logo=mongoose&logoColor=white)
+ 
+**Databases:** ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=flat&logo=mongodb&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=flat&logo=mysql&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/postgres-%23316192.svg?style=flat&logo=postgresql&logoColor=white)
+ 
+**Tools:** ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=flat&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=flat&logo=github&logoColor=white) ![Vite](https://img.shields.io/badge/vite-%23646CFF.svg?style=flat&logo=vite&logoColor=white) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat&logo=postman&logoColor=white)
+ 
+## 📊 GitHub Stats
+ 
 <div align="center">
-
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=karzkc&hide=html,css&theme=neon&layout=donut&count=7" alt="Top Languages">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=karzkc&hide=html,css,php,ejs&theme=neon&layout=donut&count=7" alt="Top Languages">
 </div>
 
-
-![Profile view counter on GitHub](https://komarev.com/ghpvc/?username=Karzkc)
-
-
-
-
-
-
-
-
+ --- 
+ ![Profile view counter on GitHub](https://komarev.com/ghpvc/?username=Karzkc)
